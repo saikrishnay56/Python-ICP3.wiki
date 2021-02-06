@@ -189,6 +189,9 @@ After replacing  the max in each row by 0
  [ 8 25 25 18  0]]
 
 
+I have learned from these class topics like class, web scraping and Numpy.
+The challenges I faced during this programming is Numpy reshaping the array to 4 to 5 and replacing it with max value by each row in 0. 
+
 
 
 
