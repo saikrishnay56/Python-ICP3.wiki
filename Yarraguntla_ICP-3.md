@@ -27,14 +27,14 @@ Program Execution: class Employee:
 
     def fullname(self):
         return '{} {}'.format(self.name, self.family)
-# Inheriting the Employee class
+ Inheriting the Employee class
 class FullTimeEmployee(Employee):
     # Redefining the full name function
     def fullname(self):
         return '{} {} {}'.format(self.name, self.family, self.department)
 if __name__ == '__main__':
 
-   # emp_1 and emp_2 are  the instance created for Employee class
+    emp_1 and emp_2 are  the instance created for Employee class
     emp_1 = Employee('John', 'B', 70000, 'Sales')
     emp_2 = Employee('William','M ', 110000, 'Management')
     # Fte_1 and Fte_2 are the instance created for FullTimeEmployee class
