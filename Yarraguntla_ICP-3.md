@@ -27,17 +27,14 @@ Program Execution: class Employee:
 
     def fullname(self):
         return '{} {}'.format(self.name, self.family)
-
 # Inheriting the Employee class
 class FullTimeEmployee(Employee):
     # Redefining the full name function
     def fullname(self):
         return '{} {} {}'.format(self.name, self.family, self.department)
-
-
 if __name__ == '__main__':
 
-    # emp_1 and emp_2 are  the instance created for Employee class
+   # emp_1 and emp_2 are  the instance created for Employee class
     emp_1 = Employee('John', 'B', 70000, 'Sales')
     emp_2 = Employee('William','M ', 110000, 'Management')
     # Fte_1 and Fte_2 are the instance created for FullTimeEmployee class
@@ -54,6 +51,7 @@ if __name__ == '__main__':
     Fte_1.fullname()
     print("The full name of the Fte employee is :", Fte_1.fullname())
     print("The count of the employees is : ", Employee.count)
+
 Here, I have taken Employee class and count, total salary and total average salary. Later then I initialize the name family salary and department. Where employee count +=1. Every time I take the new employee It increments by 1. And then average salary, where it depends on no of employees and total salary of all the employees. Later I have given the values to all the objects which I initialized. Here the output is 
 Output:
 John
@@ -107,7 +105,7 @@ if __name__== '__main__':
     #function call
     searchInURL()
 
-Output:Title is: Deep learning - Wikipedia
+Output: Title is: Deep learning - Wikipedia
 None
 #mw-head
 #searchInput
