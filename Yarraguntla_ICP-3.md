@@ -160,7 +160,7 @@ np.random.randint(low=1, high=100, size=4, dtype)'''
 vector = np.random.randint(1, 50, 20)
 print("vector with random values and of size 15 having only float in the range 1-20")
 print(vector)
-# reshape the array to 4 by 5 array = np.reshape(row, column)
+ reshape the array to 4 by 5 array = np.reshape(row, column)
 print("Reshaping the array to 4 by 5 ")
 array = vector.reshape(4, 5)
 print(array)
