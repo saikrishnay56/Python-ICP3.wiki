@@ -82,8 +82,8 @@ def searchInURL():
     source= "https://en.wikipedia.org/wiki/Deep_learning"
     response= requests.get(source).text
     soup= BeautifulSoup(response, "lxml")
-    # Printing the title
-   # wikititle =soup.title
+    Printing the title
+    wikititle =soup.title
     Title = soup.title.text
     print("Title is:",Title)
 
